@@ -1,0 +1,23 @@
+# Claves
+.env
+
+# Vídeos y material pesado (no caben en git; haz copia en Drive/disco)
+referencias/*
+!referencias/.gitkeep
+entrada/*
+!entrada/.gitkeep
+proyectos/*/assets/
+proyectos/*/edicion/renders/
+proyectos/*/edicion/node_modules/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+
+# Sistema
+.DS_Store
+__pycache__/
+node_modules/
+.hyperframes/cache/

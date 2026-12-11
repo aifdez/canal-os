@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(python scripts/*)",
+      "Bash(npx hyperframes *)",
+      "Bash(npx -y hyperframes *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(yt-dlp *)",
+      "Bash(ls *)",
+      "Bash(open *)"
+    ]
+  }
+}
